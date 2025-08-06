@@ -34,7 +34,7 @@
 - [DELETE](https://www.oracletutorial.com/oracle-basics/oracle-delete/)
 
 # WEEK1: DESIGN THE DATA BASE of the FOLLOWING
-![DB1](DBD1.png)
+![DB1](https://github.com/NARASIMHULU19/DBMS-LAB/blob/main/DBD1.png)
 ![DB2](DBD3.png)
 ![DB3](DBD2.png)
 
