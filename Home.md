@@ -139,5 +139,5 @@
 ### Reserves Instances
 ![Reserves_InStances](https://github.com/NARASIMHULU19/DBMS-LAB/blob/main/boat.png)
 ### Boat Instances
-![boat_instances](boat1.png)
+![boat_instances](https://github.com/NARASIMHULU19/DBMS-LAB/blob/main/boat1.png)
 
