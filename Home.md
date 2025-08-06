@@ -35,8 +35,8 @@
 
 # WEEK1: DESIGN THE DATA BASE of the FOLLOWING
 ![DB1](https://github.com/NARASIMHULU19/DBMS-LAB/blob/main/DBD1.png)
-![DB2](DBD3.png)
-![DB3](DBD2.png)
+![DB2](https://github.com/NARASIMHULU19/DBMS-LAB/blob/main/DBD3.png)
+![DB3](https://github.com/NARASIMHULU19/DBMS-LAB/blob/main/DBD2.png)
 
 ## Do the following things for the above data base
 1. CREATE TABLES OF THE ABOVE DataBase With Out Constraints [2M]
@@ -127,17 +127,17 @@
 
 ## USE THE FOLLOWING RELATIONAL SCHEMA and its instances Complete Week-2 Lab Session
 ### Company Relatinal Schema 
-![COMPANY DATABASE SCHEMA](CompanyDB.png)
+![COMPANY DATABASE SCHEMA](https://github.com/NARASIMHULU19/DBMS-LAB/blob/main/CompanyDB.png)
 ### Company Relational Instances
-![COMAPANY_INSTANCES1](Company1.png)
-![Company_Instances2](company2.png)
+![COMAPANY_INSTANCES1](https://github.com/NARASIMHULU19/DBMS-LAB/blob/main/Company1.png)
+![Company_Instances2](https://github.com/NARASIMHULU19/DBMS-LAB/blob/main/company2.png)
 ## Also Implement the Following Sailors Database
 ### Sailors Database Schema
-![SailorsDB](Salors_DB.png)
+![SailorsDB](https://github.com/NARASIMHULU19/DBMS-LAB/blob/main/Salors_DB.png)
 ### Sailors Instances
-![Sailors_INSTANCE](Sailors.png)
+![Sailors_INSTANCE](https://github.com/NARASIMHULU19/DBMS-LAB/blob/main/Sailors.png)
 ### Reserves Instances
-![Reserves_InStances](boat.png)
+![Reserves_InStances](https://github.com/NARASIMHULU19/DBMS-LAB/blob/main/boat.png)
 ### Boat Instances
 ![boat_instances](boat1.png)
 
